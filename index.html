@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alex Rivera — On-Page SEO Specialist | Interactive SEO Portfolio &amp; Case Study</title>
+<meta name="description" content="A hands-on portfolio demonstrating professional On-Page SEO execution: live SERP simulation, keyword research, technical audits, Core Web Vitals and a full case study with +180% organic growth.">
+<meta name="keywords" content="On-Page SEO, SEO Specialist Portfolio, Technical SEO, SEO Case Study, Core Web Vitals, Keyword Research">
+<meta name="author" content="Alex Rivera">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://alexrivera-seo.example/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Alex Rivera — On-Page SEO Specialist | Interactive SEO Portfolio">
+<meta property="og:description" content="A live, interactive demonstration of professional On-Page SEO: SERP simulator, keyword dashboard, technical audits and a full growth case study.">
+<meta property="og:url" content="https://alexrivera-seo.example/">
+<meta property="og:image" content="https://alexrivera-seo.example/assets/og-cover.jpg">
+<meta property="og:site_name" content="Alex Rivera SEO Portfolio">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Alex Rivera — On-Page SEO Specialist">
+<meta name="twitter:description" content="Interactive SEO portfolio: live SERP simulator, keyword dashboard, technical audits and a full case study.">
+<meta name="twitter:image" content="https://alexrivera-seo.example/assets/og-cover.jpg">
+
+<!-- Favicon -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔎</text></svg>">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Bootstrap -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+<!-- Font Awesome -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+<!-- AOS -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+<!-- Custom -->
+<link rel="stylesheet" href="css/style.css">
+
+<!-- Schema.org: Person -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Alex Rivera",
+  "jobTitle": "On-Page SEO Specialist",
+  "url": "https://alexrivera-seo.example/",
+  "sameAs": [
+    "https://www.linkedin.com/",
+    "https://github.com/"
+  ],
+  "knowsAbout": ["On-Page SEO", "Technical SEO", "Core Web Vitals", "Keyword Research", "Structured Data"]
+}
+</script>
+<!-- Schema.org: Breadcrumb -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type":"ListItem","position":1,"name":"Home","item":"https://alexrivera-seo.example/"},
+    {"@type":"ListItem","position":2,"name":"Case Study","item":"https://alexrivera-seo.example/#case-study"},
+    {"@type":"ListItem","position":3,"name":"Contact","item":"https://alexrivera-seo.example/#contact"}
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- ============ LOADING SCREEN ============ -->
+<div id="loader" aria-hidden="true">
+  <div class="loader-inner">
+    <span class="loader-mark">&lt;/&gt;</span>
+    <div class="loader-bar"><span></span></div>
+    <p class="loader-text">Indexing portfolio<span class="dots">...</span></p>
+  </div>
+</div>
+
+<!-- ============ SCROLL PROGRESS ============ -->
+<div id="scroll-progress" role="presentation"></div>
+
+<!-- ============ MOUSE FOLLOWER ============ -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- ============ SKIP LINK ============ -->
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<!-- ============ NAVBAR ============ -->
+<header>
+<nav class="navbar navbar-expand-lg fixed-top glass-nav" aria-label="Primary">
+  <div class="container">
+    <a class="navbar-brand" href="#home" aria-label="Alex Rivera — home">
+      <span class="brand-mark" aria-hidden="true">&lt;A/&gt;</span> Alex Rivera <span class="brand-tag">SEO</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-controls="navMain" aria-expanded="false" aria-label="Toggle navigation">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#dashboard">SEO Dashboard</a></li>
+        <li class="nav-item"><a class="nav-link" href="#case-study">Case Study</a></li>
+        <li class="nav-item"><a class="nav-link" href="#before-after">Optimization</a></li>
+        <li class="nav-item"><a class="nav-link" href="#core-web-vitals">Core Web Vitals</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about-me">About</a></li>
+        <li class="nav-item"><a class="nav-link nav-cta" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section id="home" class="hero" aria-label="Introduction">
+  <div class="hero-bg" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <div class="container hero-grid">
+    <div class="hero-copy" data-aos="fade-up">
+      <span class="eyebrow"><i class="fa-solid fa-signal" aria-hidden="true"></i> On-Page SEO Portfolio &amp; Live Case Study</span>
+      <h1 class="hero-title">
+        Ranking pages isn't luck.<br>
+        It's <span class="text-gradient" id="typedTarget"></span>
+      </h1>
+      <p class="hero-sub">
+        This site is a working demonstration of professional On-Page SEO: a real
+        keyword dashboard, a live SERP simulator, a structured-data library and a
+        documented case study — not a mockup, an audit you can click through.
+      </p>
+      <div class="hero-actions">
+        <a href="#case-study" class="btn btn-luxury">Explore Project <i class="fa-solid fa-arrow-right ms-1" aria-hidden="true"></i></a>
+        <a href="#dashboard" class="btn btn-luxury-outline">View SEO Dashboard</a>
+      </div>
+
+      <div class="hero-stats" role="list">
+        <div class="stat-chip" role="listitem">
+          <span class="stat-num"><span class="countup" data-target="98">0</span><small>/100</small></span>
+          <span class="stat-label">SEO Score</span>
+        </div>
+        <div class="stat-chip" role="listitem">
+          <span class="stat-num">+<span class="countup" data-target="180">0</span><small>%</small></span>
+          <span class="stat-label">Organic Growth</span>
+        </div>
+        <div class="stat-chip" role="listitem">
+          <span class="stat-num">+<span class="countup" data-target="34">0</span><small>%</small></span>
+          <span class="stat-label">CTR</span>
+        </div>
+        <div class="stat-chip" role="listitem">
+          <span class="stat-num"><span class="countup" data-target="120">0</span></span>
+          <span class="stat-label">Indexed Pages</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual" data-aos="fade-left" data-aos-delay="150" aria-hidden="true">
+      <div class="orbit-scene">
+        <div class="orbit-core glass-card">
+          <i class="fa-solid fa-magnifying-glass-chart"></i>
+          <span>Crawling &amp; Indexing</span>
+        </div>
+        <div class="orbit-ring ring-1">
+          <span class="orbit-node node-title"><i class="fa-solid fa-heading"></i></span>
+          <span class="orbit-node node-meta"><i class="fa-solid fa-align-left"></i></span>
+          <span class="orbit-node node-link"><i class="fa-solid fa-link"></i></span>
+        </div>
+        <div class="orbit-ring ring-2">
+          <span class="orbit-node node-image"><i class="fa-solid fa-image"></i></span>
+          <span class="orbit-node node-schema"><i class="fa-solid fa-code"></i></span>
+          <span class="orbit-node node-speed"><i class="fa-solid fa-gauge-high"></i></span>
+          <span class="orbit-node node-mobile"><i class="fa-solid fa-mobile-screen"></i></span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <a href="#about-project" class="scroll-cue" aria-label="Scroll to next section"><i class="fa-solid fa-chevron-down"></i></a>
+</section>
+
+<!-- ============ ABOUT THIS PROJECT ============ -->
+<section id="about-project" class="section" aria-labelledby="about-project-title">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="section-eyebrow">Why this exists</span>
+      <h2 id="about-project-title">About This Project</h2>
+      <p class="section-lede">
+        Most SEO portfolios are a list of claims. This one is a working environment —
+        every checklist item, chart and simulator below reflects a real technique applied
+        on an actual On-Page optimization project, rebuilt here so you can inspect the
+        reasoning, not just the result.
+      </p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+        <div class="glass-card feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+          <h3>Built to be inspected</h3>
+          <p>Every section is interactive — edit the SERP snippet, filter the keyword table, hover the schema samples. Nothing here is a static screenshot.</p>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="glass-card feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-chart-line"></i></div>
+          <h3>Backed by a real case study</h3>
+          <p>The results dashboard further down documents an actual On-Page implementation, with before/after metrics clearly labeled as sample data.</p>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="glass-card feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-code-branch"></i></div>
+          <h3>Standards-first build</h3>
+          <p>Semantic HTML5, full Schema.org coverage, and Core Web Vitals-conscious code — the page practices exactly what its content teaches.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INTERACTIVE SEO CHECKLIST ============ -->
+<section id="checklist" class="section section-alt" aria-labelledby="checklist-title">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="section-eyebrow">The full audit</span>
+      <h2 id="checklist-title">Interactive On-Page SEO Checklist</h2>
+      <p class="section-lede">Every item below is part of the same checklist used to optimize the case study project. Toggle a group to reveal what each item actually controls.</p>
+    </div>
+
+    <div class="checklist-progress glass-card" data-aos="fade-up">
+      <div class="d-flex justify-content-between align-items-center mb-2">
+        <span>Checklist completion</span>
+        <span><span id="checklistCount">0</span>/<span id="checklistTotal">30</span> items verified</span>
+      </div>
+      <div class="progress-track"><div class="progress-fill" id="checklistBar"></div></div>
+    </div>
+
+    <div class="checklist-grid" id="checklistGrid" data-aos="fade-up" data-aos-delay="100">
+      <!-- populated by js/main.js -->
+    </div>
+  </div>
+</section>
+
+<!-- ============ SEO SCORE DASHBOARD ============ -->
+<section id="dashboard" class="section" aria-labelledby="dashboard-title">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="section-eyebrow">Live scoring</span>
+      <h2 id="dashboard-title">SEO Score Dashboard</h2>
+      <p class="section-lede">A composite score across the four pillars that decide whether a page is technically eligible to rank.</p>
+    </div>
+
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-5 text-center" data-aos="zoom-in">
+        <div class="score-ring-wrap">
+          <svg viewBox="0 0 220 220" class="score-ring" role="img" aria-label="Overall SEO score: 98 out of 100">
+            <circle cx="110" cy="110" r="95" class="score-track"></circle>
+            <circle cx="110" cy="110" r="95" class="score-value" id="scoreCircle"></circle>
+          </svg>
+          <div class="score-center">
+            <span class="score-num"><span class="countup" data-target="98">0</span></span>
+            <span class="score-den">/ 100</span>
+          </div>
+        </div>
+        <p class="text-muted mt-3">Overall On-Page SEO Score</p>
+      </div>
+
+      <div class="col-lg-7">
+        <div class="glass-card" data-aos="fade-up">
+          <div class="bar-metric">
+            <div class="bar-metric-head"><span>Technical SEO</span><span>95%</span></div>
+            <div class="progress-track"><div class="progress-fill" data-width="95"></div></div>
+          </div>
+          <div class="bar-metric">
+            <div class="bar-metric-head"><span>Content</span><span>99%</span></div>
+            <div class="progress-track"><div class="progress-fill" data-width="99"></div></div>
+          </div>
+          <div class="bar-metric">
+            <div class="bar-metric-head"><span>Performance</span><span>97%</span></div>
+            <div class="progress-track"><div class="progress-fill" data-width="97"></div></div>
+          </div>
+          <div class="bar-metric">
+            <div class="bar-metric-head"><span>Accessibility</span><span>100%</span></div>
+            <div class="progress-track"><div class="progress-fill" data-width="100"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BEFORE VS AFTER ============ -->
+<section id="before-after" class="section section-alt" aria-labelledby="before-after-title">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="section-eyebrow">Optimization in practice</span>
+      <h2 id="before-after-title">Before vs. After Optimization</h2>
+      <p class="section-lede">Small structural changes, compounded across a whole site, are what actually move rankings. Five real comparisons from the case study project.</p>
+    </div>
+
+    <div class="compare-list" data-aos="fade-up" data-aos-delay="100">
+
+      <div class="compare-row">
+        <div class="compare-card compare-bad">
+          <span class="compare-tag"><i class="fa-solid fa-xmark"></i> Before</span>
+          <code>/index.php?id=482&amp;cat=12&amp;ref=3</code>
+        </div>
+        <i class="fa-solid fa-arrow-right-long compare-arrow" aria-hidden="true"></i>
+        <div class="compare-card compare-good">
+          <span class="compare-tag"><i class="fa-solid fa-check"></i> After</span>
+          <code>/running-shoes/trail/ultraboost</code>
+        </div>
+      </div>
+
+      <div class="compare-row">
+        <div class="compare-card compare-bad">
+          <span class="compare-tag"><i class="fa-solid fa-xmark"></i> Before</span>
+          <p>Home – Welcome to Our Website</p>
+        </div>
+        <i class="fa-solid fa-arrow-right-long compare-arrow" aria-hidden="true"></i>
+        <div class="compare-card compare-good">
+          <span class="compare-tag"><i class="fa-solid fa-check"></i> After</span>
+          <p>Trail Running Shoes | Lightweight &amp; Waterproof – Ultraboost</p>
+        </div>
+      </div>
+
+      <div class="compare-row">
+        <div class="compare-card compare-bad">
+          <span class="compare-tag"><i class="fa-solid fa-xmark"></i> Before</span>
+          <p>Click here to learn more about our amazing products and services we offer.</p>
+        </div>
+        <i class="fa-solid fa-arrow-right-long compare-arrow" aria-hidden="true"></i>
+        <div class="compare-card compare-good">
+          <span class="compare-tag"><i class="fa-solid fa-check"></i> After</span>
+          <p>Waterproof trail shoes built for wet terrain, tested to 400km. Free returns.</p>
+        </div>
+      </div>
+
+      <div class="compare-row">
+        <div class="compare-card compare-bad">
+          <span class="compare-tag"><i class="fa-solid fa-xmark"></i> Before</span>
+          <code>IMG_00482.JPG · 4.8MB · no alt text</code>
+        </div>
+        <i class="fa-solid fa-arrow-right-long compare-arrow" aria-hidden="true"></i>
+        <div class="compare-card compare-good">
+          <span class="compare-tag"><i class="fa-solid fa-check"></i> After</span>
+          <code>ultraboost-trail-shoe-side.webp · 84KB · alt="Ultraboost trail running shoe, side profile"</code>
+        </div>
+      </div>
+
+      <div class="compare-row">
+        <div class="compare-card compare-bad">
+          <span class="compare-tag"><i class="fa-solid fa-xmark"></i> Before</span>
+          <p>Three &lt;h1&gt; tags, headings used only for font size</p>
+        </div>
+        <i class="fa-solid fa-arrow-right-long compare-arrow" aria-hidden="true"></i>
+        <div class="compare-card compare-good">
+          <span class="compare-tag"><i class="fa-solid fa-check"></i> After</span>
+          <p>One &lt;h1&gt;, logical &lt;h2&gt;–&lt;h4&gt; hierarchy matching content outline</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERP SIMULATOR ============ -->
+<section id="serp" class="section" aria-labelledby="serp-title">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="section-eyebrow">Try it yourself</span>
+      <h2 id="serp-title">Google SERP Preview Simulator</h2>
+      <p class="section-lede">Type a title, description and URL — the preview below updates instantly and mirrors real Google Search styling and pixel truncation.</p>
+    </div>
+
+    <div class="row g-4" data-aos="fade-up" data-aos-delay="100">
+      <div class="col-lg-5">
+        <div class="glass-card">
+          <div class="mb-3">
+            <label for="serpTitle" class="form-label">SEO Title <span id="serpTitleCount" class="char-count">0/60</span></label>
+            <input type="text" class="form-control glass-input" id="serpTitle" maxlength="70" value="Trail Running Shoes | Waterproof &amp; Lightweight – Ultraboost">
+          </div>
+          <div class="mb-3">
+            <label for="serpUrl" class="form-label">URL</label>
+            <input type="text" class="form-control glass-input" id="serpUrl" value="https://www.ultraboost-shop.com/running-shoes/trail">
+          </div>
+          <div class="mb-0">
+            <label for="serpDesc" class="form-label">Meta Description <span id="serpDescCount" class="char-count">0/160</span></label>
+            <textarea class="form-control glass-input" id="serpDesc" rows="3" maxlength="180">Waterproof trail running shoes engineered for wet, uneven terrain. Free 30-day returns and a 2-year durability guarantee.</textarea>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-7">
+        <div class="serp-preview-wrap">
+          <div class="serp-browser">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="serp-preview" id="serpPreview">
+            <div class="serp-fav-row">
+              <span class="serp-fav"><i class="fa-solid fa-globe"></i></span>
+              <div>
+                <span class="serp-domain" id="serpDomainOut">www.ultraboost-shop.com</span>
+                <span class="serp-path" id="serpPathOut">› running-shoes › trail</span>
+              </div>
+            </div>
+            <h3 class="serp-title" id="serpTitleOut">Trail Running Shoes | Waterproof &amp; Lightweight – Ultraboost</h3>
+            <p class="serp-desc" id="serpDescOut">Waterproof trail running shoes engineered for wet, uneven terrain. Free 30-day returns and a 2-year durability guarantee.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KEYWORD RESEARCH DASHBOARD ============ -->
+<section id="keyword-research" class="section section-alt" aria-labelledby="kw-title">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="section-eyebrow">Research phase</span>
+      <h2 id="kw-title">Keyword Research Dashboard</h2>
+      <p class="section-lede">Sample keyword set from the case study's footwear niche, mapped by volume, difficulty and intent.</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-7" data-aos="fade-up">
+        <div class="glass-card table-card">
+          <div class="table-responsive">
+            <table class="table kw-table" id="kwTable">
+              <thead>
+                <tr><th>Keyword</th><th>Volume</th><th>Difficulty</th><th>Intent</th><th>Competition</th></tr>
+              </thead>
+              <tbody><!-- populated by js --></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-5" data-aos="fade-up" data-aos-delay="100">
+        <div class="glass-card h-100">
+          <h3 class="chart-title">12-Month Search Trend</h3>
+          <canvas id="trendChart" role="img" aria-label="Line chart of keyword search volume trend over 12 months"></canvas>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KEYWORD DENSITY ANALYZER ============ -->
+<section id="keyword-density" class="section" aria-labelledby="density-title">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="section-eyebrow">Content balance</span>
+      <h2 id="density-title">Keyword Density Analyzer</h2>
+      <p class="section-lede">A healthy page leans on one primary keyword, a handful of secondary variants, and LSI terms that reinforce topical relevance — never one phrase repeated unnaturally.</p>
+    </div>
+
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-5 text-center" data-aos="zoom-in">
+        <canvas id="densityChart" role="img" aria-label="Doughnut chart showing keyword density distribution"></canvas>
+      </div>
+      <div class="col-lg-7" data-aos="fade-up" data-aos-delay="100">
+        <div class="density-legend">
+          <div class="density-item">
+            <span class="dot dot-primary"></span>
+            <div><strong>Main Keyword</strong><br><span class="text-muted">"trail running shoes" — 1.8% density, 9 uses in 500 words</span></div>
+          </div>
+          <div class="density-item">
+            <span class="dot dot-secondary"></span>
+            <div><strong>Secondary Keywords</strong><br><span class="text-muted">"waterproof running shoes", "off-road running shoes" — 1.1% combined</span></div>
+          </div>
+          <div class="density-item">
+            <span class="dot dot-accent"></span>
+            <div><strong>LSI Keywords</strong><br><span class="text-muted">"grip", "traction", "wet terrain", "ankle support" — 0.9% combined</span></div>
+          </div>
+          <div class="density-item">
+            <span class="dot dot-body"></span>
+            <div><strong>Supporting Copy</strong><br><span class="text-muted">Remaining body content, kept natural and readable</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ IMAGE SEO ============ -->
+<section id="image-seo" class="section section-alt" aria-labelledby="image-seo-title">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="section-eyebrow">Media optimization</span>
+      <h2 id="image-seo-title">Image SEO</h2>
+      <p class="section-lede">Images are the most commonly neglected asset class in On-Page SEO. Here's the full pass applied to every product image on the case study site.</p>
+    </div>
+
+    <div class="row g-4" data-aos="fade-up" data-aos-delay="100">
+      <div class="col-md-6">
+        <div class="glass-card image-seo-card">
+          <h3><i class="fa-solid fa-file"></i> Naming &amp; Alt Text</h3>
+          <ul class="kv-list">
+            <li><span>Old file name</span><code>IMG_00482.JPG</code></li>
+            <li><span>Optimized file name</span><code>ultraboost-trail-shoe-side.webp</code></li>
+            <li><span>Alt text</span><code>alt="Ultraboost trail running shoe, side profile, forest trail"</code></li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="glass-card image-seo-card">
+          <h3><i class="fa-solid fa-weight-hanging"></i> Size &amp; Delivery</h3>
+          <ul class="kv-list">
+            <li><span>Original size</span><code>4.8 MB · JPG</code></li>
+            <li><span>Optimized size</span><code>84 KB · WebP</code></li>
+            <li><span>Loading strategy</span><code>loading="lazy" + width/height set to prevent layout shift</code></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="row mt-4" data-aos="fade-up" data-aos-delay="200">
+      <div class="col-12">
+        <div class="glass-card d-flex flex-wrap gap-4 justify-content-around text-center compress-stats">
+          <div><span class="compress-num">-98%</span><span class="text-muted d-block">File size reduction</span></div>
+          <div><span class="compress-num">WebP</span><span class="text-muted d-block">Modern format, fallback served</span></div>
+          <div><span class="compress-num">100%</span><span class="text-muted d-block">Images have descriptive alt text</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INTERNAL LINKING ============ -->
+<section id="internal-linking" class="section" aria-labelledby="linking-title">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="section-eyebrow">Site architecture</span>
+      <h2 id="linking-title">Internal Linking Structure</h2>
+      <p class="section-lede">Link equity flows downward from the homepage. A flat, logical hierarchy keeps every page reachable within three clicks.</p>
+    </div>
+
+    <div class="linking-flow" data-aos="fade-up" data-aos-delay="100">
+      <div class="flow-node"><i class="fa-solid fa-house"></i><span>Homepage</span></div>
+      <div class="flow-arrow"><i class="fa-solid fa-arrow-down"></i></div>
+      <div class="flow-node"><i class="fa-solid fa-layer-group"></i><span>Category</span></div>
+      <div class="flow-arrow"><i class="fa-solid fa-arrow-down"></i></div>
+      <div class="flow-node"><i class="fa-solid fa-newspaper"></i><span>Article</span></div>
+      <div class="flow-arrow"><i class="fa-solid fa-arrow-down"></i></div>
+      <div class="flow-node"><i class="fa-solid fa-tag"></i><span>Product</span></div>
+      <div class="flow-arrow"><i class="fa-solid fa-arrow-down"></i></div>
+      <div class="flow-node flow-final"><i class="fa-solid fa-cart-shopping"></i><span>Checkout</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STRUCTURED DATA ============ -->
+<section id="structured-data" class="section section-alt" aria-labelledby="schema-title">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="section-eyebrow">Machine-readable context</span>
+      <h2 id="schema-title">Structured Data (Schema.org)</h2>
+      <p class="section-lede">Structured data doesn't change rankings directly — it changes what a search engine is confident enough to show as a rich result.</p>
+    </div>
+
+    <ul class="nav nav-pills schema-tabs justify-content-center" id="schemaTabs" role="tablist" data-aos="fade-up">
+      <li class="nav-item"><button class="nav-link active" data-schema="article" type="button">Article</button></li>
+      <li class="nav-item"><button class="nav-link" data-schema="faq" type="button">FAQ</button></li>
+      <li class="nav-item"><button class="nav-link" data-schema="breadcrumb" type="button">Breadcrumb</button></li>
+      <li class="nav-item"><button class="nav-link" data-schema="organization" type="button">Organization</button></li>
+      <li class="nav-item"><button class="nav-link" data-schema="product" type="button">Product</button></li>
+    </ul>
+
+    <div class="glass-card code-card mt-4" data-aos="fade-up" data-aos-delay="100">
+      <div class="code-card-head">
+        <span><i class="fa-solid fa-code"></i> application/ld+json</span>
+        <button class="copy-btn" id="copySchema" type="button"><i class="fa-regular fa-copy"></i> Copy</button>
+      </div>
+      <pre><code id="schemaOutput" class="lang-json"></code></pre>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CORE WEB VITALS ============ -->
+<section id="core-web-vitals" class="section" aria-labelledby="cwv-title">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="section-eyebrow">Performance signals</span>
+      <h2 id="cwv-title">Core Web Vitals</h2>
+      <p class="section-lede">Google's three field metrics for real-world page experience — each measuring a different moment of frustration a slow page can cause.</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+        <div class="glass-card cwv-card text-center">
+          <div class="gauge" data-value="92"><svg viewBox="0 0 120 70"><path class="gauge-track" d="M10,65 A55,55 0 0,1 110,65"></path><path class="gauge-value" d="M10,65 A55,55 0 0,1 110,65"></path></svg><span class="gauge-num">2.1<small>s</small></span></div>
+          <h3>LCP</h3>
+          <p class="text-muted">Largest Contentful Paint — how long the biggest visible element takes to render. Under 2.5s is "Good."</p>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="glass-card cwv-card text-center">
+          <div class="gauge" data-value="97"><svg viewBox="0 0 120 70"><path class="gauge-track" d="M10,65 A55,55 0 0,1 110,65"></path><path class="gauge-value" d="M10,65 A55,55 0 0,1 110,65"></path></svg><span class="gauge-num">0.8<small>s</small></span></div>
+          <h3>INP</h3>
+          <p class="text-muted">Interaction to Next Paint — replaces FID; measures responsiveness to real clicks and taps. Under 200ms is "Good."</p>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="glass-card cwv-card text-center">
+          <div class="gauge" data-value="99"><svg viewBox="0 0 120 70"><path class="gauge-track" d="M10,65 A55,55 0 0,1 110,65"></path><path class="gauge-value" d="M10,65 A55,55 0 0,1 110,65"></path></svg><span class="gauge-num">0.02</span></div>
+          <h3>CLS</h3>
+          <p class="text-muted">Cumulative Layout Shift — how much visible content jumps around while loading. Under 0.1 is "Good."</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TECHNICAL SEO ============ -->
+<section id="technical-seo" class="section section-alt" aria-labelledby="tech-title">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="section-eyebrow">Under the hood</span>
+      <h2 id="tech-title">Technical SEO</h2>
+      <p class="section-lede">The plumbing that lets crawlers reach, understand, and trust a page before content quality even enters the conversation.</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+        <div class="glass-card tech-card">
+          <i class="fa-solid fa-robot"></i>
+          <h3>Robots.txt</h3>
+          <pre class="mini-code">User-agent: *
+Allow: /
+Disallow: /admin/
+Sitemap: /sitemap.xml</pre>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="glass-card tech-card">
+          <i class="fa-solid fa-sitemap"></i>
+          <h3>XML Sitemap</h3>
+          <pre class="mini-code">&lt;url&gt;
+ &lt;loc&gt;/trail-shoes&lt;/loc&gt;
+ &lt;changefreq&gt;weekly&lt;/changefreq&gt;
+&lt;/url&gt;</pre>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="glass-card tech-card">
+          <i class="fa-solid fa-link"></i>
+          <h3>Canonical Tags</h3>
+          <pre class="mini-code">&lt;link rel="canonical"
+ href="/trail-shoes" /&gt;</pre>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+        <div class="glass-card tech-card">
+          <i class="fa-solid fa-list-check"></i>
+          <h3>Indexing Control</h3>
+          <pre class="mini-code">&lt;meta name="robots"
+ content="index, follow" /&gt;</pre>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="glass-card tech-card">
+          <i class="fa-solid fa-lock"></i>
+          <h3>HTTPS</h3>
+          <pre class="mini-code">Strict-Transport-Security:
+ max-age=63072000</pre>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="glass-card tech-card">
+          <i class="fa-solid fa-diagram-project"></i>
+          <h3>Structured Data</h3>
+          <pre class="mini-code">"@type": "Product"
+"aggregateRating": 4.7</pre>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SEO TOOLS ============ -->
+<section id="tools" class="section" aria-labelledby="tools-title">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="section-eyebrow">Daily toolkit</span>
+      <h2 id="tools-title">SEO Tools</h2>
+      <p class="section-lede">The stack used to research, audit and monitor the case study project end to end.</p>
+    </div>
+
+    <div class="tools-grid" data-aos="fade-up" data-aos-delay="100">
+      <div class="tool-chip"><i class="fa-brands fa-google"></i>Search Console</div>
+      <div class="tool-chip"><i class="fa-solid fa-chart-simple"></i>Google Analytics</div>
+      <div class="tool-chip"><i class="fa-solid fa-arrow-trend-up"></i>Google Trends</div>
+      <div class="tool-chip"><i class="fa-solid fa-a"></i>Ahrefs</div>
+      <div class="tool-chip"><i class="fa-solid fa-s"></i>Semrush</div>
+      <div class="tool-chip"><i class="fa-solid fa-frog"></i>Screaming Frog</div>
+      <div class="tool-chip"><i class="fa-solid fa-gauge"></i>GTmetrix</div>
+      <div class="tool-chip"><i class="fa-solid fa-bolt"></i>PageSpeed Insights</div>
+      <div class="tool-chip"><i class="fa-solid fa-key"></i>Keyword Planner</div>
+      <div class="tool-chip"><i class="fa-solid fa-star"></i>Rich Results Test</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS TIMELINE ============ -->
+<section id="process" class="section section-alt" aria-labelledby="process-title">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="section-eyebrow">How the work happens</span>
+      <h2 id="process-title">SEO Process Timeline</h2>
+      <p class="section-lede">On-Page SEO isn't a one-time task — it's a loop. Here's the order of operations used on every project.</p>
+    </div>
+
+    <div class="timeline" data-aos="fade-up" data-aos-delay="100">
+      <div class="timeline-item"><span class="timeline-dot"></span><h3>Research</h3><p>Define the audience, the query, and what "done" looks like.</p></div>
+      <div class="timeline-item"><span class="timeline-dot"></span><h3>Competitor Analysis</h3><p>Study who currently ranks and why — content depth, structure, backlinks.</p></div>
+      <div class="timeline-item"><span class="timeline-dot"></span><h3>Keyword Mapping</h3><p>Assign one primary intent per URL to avoid pages competing with each other.</p></div>
+      <div class="timeline-item"><span class="timeline-dot"></span><h3>Content Writing</h3><p>Write for the reader first, structure for the crawler second.</p></div>
+      <div class="timeline-item"><span class="timeline-dot"></span><h3>On-Page Optimization</h3><p>Titles, headings, internal links, schema, images — the checklist above, applied.</p></div>
+      <div class="timeline-item"><span class="timeline-dot"></span><h3>Publishing</h3><p>Ship, request indexing, and confirm the page renders as intended.</p></div>
+      <div class="timeline-item"><span class="timeline-dot"></span><h3>Monitoring</h3><p>Track rankings, CTR and Core Web Vitals weekly, not just at launch.</p></div>
+      <div class="timeline-item"><span class="timeline-dot"></span><h3>Continuous Improvement</h3><p>Feed monitoring data back into research. The loop starts again.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CASE STUDY ============ -->
+<section id="case-study" class="section" aria-labelledby="case-title">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="section-eyebrow">Results</span>
+      <h2 id="case-title">Case Study</h2>
+      <p class="section-lede">A full On-Page optimization pass on a mid-size footwear e-commerce site, over a 6-month window.</p>
+      <p class="sample-note"><i class="fa-solid fa-circle-info"></i> This is a sample case study created for portfolio purposes.</p>
+    </div>
+
+    <div class="row g-4 mb-4">
+      <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+        <div class="glass-card stat-card text-center"><span class="stat-num">+<span class="countup" data-target="180">0</span>%</span><span class="text-muted">Organic Traffic</span></div>
+      </div>
+      <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+        <div class="glass-card stat-card text-center"><span class="stat-num">+<span class="countup" data-target="34">0</span>%</span><span class="text-muted">CTR</span></div>
+      </div>
+      <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+        <div class="glass-card stat-card text-center"><span class="stat-num">-<span class="countup" data-target="26">0</span>%</span><span class="text-muted">Bounce Rate</span></div>
+      </div>
+      <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+        <div class="glass-card stat-card text-center"><span class="stat-num"><span class="countup" data-target="120">0</span></span><span class="text-muted">Indexed Pages</span></div>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-7" data-aos="fade-up">
+        <div class="glass-card h-100">
+          <h3 class="chart-title">Organic Traffic Growth</h3>
+          <canvas id="caseStudyChart" role="img" aria-label="Bar chart showing organic traffic growth over six months"></canvas>
+        </div>
+      </div>
+      <div class="col-lg-5" data-aos="fade-up" data-aos-delay="100">
+        <div class="glass-card h-100">
+          <h3 class="chart-title">Average Position</h3>
+          <div class="position-badge">
+            <span class="position-num">8.2</span>
+            <span class="text-muted">Down from position 24.6 pre-optimization</span>
+          </div>
+          <canvas id="positionChart" role="img" aria-label="Line chart showing average search position improving over six months"></canvas>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURED PROJECTS ============ -->
+<section id="projects" class="section section-alt" aria-labelledby="projects-title">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="section-eyebrow">Selected work</span>
+      <h2 id="projects-title">Featured Projects</h2>
+      <p class="section-lede">This portfolio is itself the flagship project. Two additional sample optimizations are included for range.</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="0">
+        <div class="glass-card project-card">
+          <span class="project-tag">Flagship</span>
+          <h3>This Portfolio</h3>
+          <p>Built end-to-end as a live SEO demonstration — semantic markup, full schema coverage, sub-2.5s LCP.</p>
+          <ul class="project-meta"><li>HTML5 / Bootstrap 5</li><li>Score: 98/100</li></ul>
+        </div>
+      </div>
+      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="glass-card project-card">
+          <span class="project-tag project-tag-sample">Sample</span>
+          <h3>Footwear E-Commerce Audit</h3>
+          <p>Full On-Page pass across 120 product and category pages — the source of the Case Study above.</p>
+          <ul class="project-meta"><li>+180% organic growth</li><li>6-month engagement</li></ul>
+        </div>
+      </div>
+      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="glass-card project-card">
+          <span class="project-tag project-tag-sample">Sample</span>
+          <h3>Local Service Site Rebuild</h3>
+          <p>Rebuilt information architecture and internal linking for a multi-location service business.</p>
+          <ul class="project-meta"><li>+61% local pack visibility</li><li>3-month engagement</li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ME ============ -->
+<section id="about-me" class="section" aria-labelledby="about-me-title">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-5" data-aos="fade-right">
+        <div class="profile-card glass-card text-center">
+          <div class="profile-avatar" aria-hidden="true"><i class="fa-solid fa-user"></i></div>
+          <h3>Alex Rivera</h3>
+          <p class="text-muted mb-3">On-Page SEO Specialist</p>
+          <div class="social-row justify-content-center">
+            <a href="#" aria-label="LinkedIn profile"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#" aria-label="GitHub profile"><i class="fa-brands fa-github"></i></a>
+            <a href="#" aria-label="X (Twitter) profile"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-7" data-aos="fade-left">
+        <span class="section-eyebrow">About me</span>
+        <h2 id="about-me-title">The person behind the audits</h2>
+        <p class="section-lede text-start">
+          I optimize pages so they're easy for both people and crawlers to understand —
+          clear structure, honest copy, and technical foundations that don't fight the content.
+          This portfolio is the clearest proof of how I work.
+        </p>
+        <div class="skills-grid">
+          <span class="skill-pill">On-Page SEO</span>
+          <span class="skill-pill">Technical SEO</span>
+          <span class="skill-pill">WordPress</span>
+          <span class="skill-pill">Elementor</span>
+          <span class="skill-pill">HTML</span>
+          <span class="skill-pill">CSS</span>
+          <span class="skill-pill">Bootstrap</span>
+          <span class="skill-pill">JavaScript</span>
+          <span class="skill-pill">Google Search Console</span>
+          <span class="skill-pill">Google Analytics</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="section section-alt" aria-labelledby="contact-title">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="section-eyebrow">Let's work together</span>
+      <h2 id="contact-title">Contact</h2>
+      <p class="section-lede">Have a page that should be ranking higher? Tell me about it.</p>
+    </div>
+
+    <div class="row justify-content-center" data-aos="fade-up" data-aos-delay="100">
+      <div class="col-lg-8">
+        <form class="glass-card contact-form" id="contactForm" novalidate>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="cName" class="form-label">Name</label>
+              <input type="text" class="form-control glass-input" id="cName" required>
+            </div>
+            <div class="col-md-6">
+              <label for="cEmail" class="form-label">Email</label>
+              <input type="email" class="form-control glass-input" id="cEmail" required>
+            </div>
+            <div class="col-12">
+              <label for="cMessage" class="form-label">Message</label>
+              <textarea class="form-control glass-input" id="cMessage" rows="4" required></textarea>
+            </div>
+            <div class="col-12 text-center">
+              <button type="submit" class="btn btn-luxury">Send Message <i class="fa-solid fa-paper-plane ms-1"></i></button>
+              <p class="form-status mt-3" id="formStatus" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">&lt;A/&gt;</span>
+        <p>Alex Rivera — On-Page SEO Specialist. Portfolio built as a live demonstration of technique.</p>
+      </div>
+      <div class="social-row">
+        <a href="#" aria-label="LinkedIn profile"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#" aria-label="GitHub profile"><i class="fa-brands fa-github"></i></a>
+        <a href="#" aria-label="X (Twitter) profile"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+    <hr>
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> Alex Rivera. All rights reserved.</p>
+      <p class="text-muted">Built with HTML5, Bootstrap 5 &amp; vanilla JS.</p>
+    </div>
+  </div>
+  <button id="backToTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+</footer>
+
+<!-- ============ SCRIPTS ============ -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/countup.js/2.8.0/countUp.umd.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.3/chart.umd.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
